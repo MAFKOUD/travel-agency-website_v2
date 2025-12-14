@@ -1,0 +1,374 @@
+{
+  "name": "Ka'n Déer Design System",
+  "version": "1.0.0",
+  "colors": {
+    "light": {
+      "background": {
+        "value": "#FCFCFC",
+        "type": "color",
+        "description": "Fond principal"
+      },
+      "foreground": {
+        "value": "#262626",
+        "type": "color",
+        "description": "Texte principal"
+      },
+      "primary": {
+        "value": "#581C87",
+        "type": "color",
+        "description": "Couleur principale (violet)"
+      },
+      "primaryForeground": {
+        "value": "#FCFCFC",
+        "type": "color",
+        "description": "Texte sur primary"
+      },
+      "secondary": {
+        "value": "#F5F5F5",
+        "type": "color",
+        "description": "Fond secondaire"
+      },
+      "secondaryForeground": {
+        "value": "#262626",
+        "type": "color",
+        "description": "Texte sur secondary"
+      },
+      "accent": {
+        "value": "#B45309",
+        "type": "color",
+        "description": "Couleur d'accent (orange)"
+      },
+      "accentForeground": {
+        "value": "#FCFCFC",
+        "type": "color",
+        "description": "Texte sur accent"
+      },
+      "muted": {
+        "value": "#F0F0F0",
+        "type": "color",
+        "description": "Fond atténué"
+      },
+      "mutedForeground": {
+        "value": "#808080",
+        "type": "color",
+        "description": "Texte atténué"
+      },
+      "destructive": {
+        "value": "#DC2626",
+        "type": "color",
+        "description": "Erreurs, suppressions"
+      },
+      "destructiveForeground": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Texte sur destructive"
+      },
+      "border": {
+        "value": "#E5E5E5",
+        "type": "color",
+        "description": "Bordures"
+      },
+      "input": {
+        "value": "#E5E5E5",
+        "type": "color",
+        "description": "Bordures d'input"
+      },
+      "ring": {
+        "value": "#581C87",
+        "type": "color",
+        "description": "Focus ring"
+      },
+      "card": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Fond de carte"
+      },
+      "cardForeground": {
+        "value": "#262626",
+        "type": "color",
+        "description": "Texte sur carte"
+      }
+    },
+    "dark": {
+      "background": {
+        "value": "#262626",
+        "type": "color",
+        "description": "Fond principal (dark)"
+      },
+      "foreground": {
+        "value": "#FCFCFC",
+        "type": "color",
+        "description": "Texte principal (dark)"
+      },
+      "primary": {
+        "value": "#8B5CF6",
+        "type": "color",
+        "description": "Couleur principale (dark)"
+      },
+      "card": {
+        "value": "#2E2E2E",
+        "type": "color",
+        "description": "Fond de carte (dark)"
+      },
+      "border": {
+        "value": "#404040",
+        "type": "color",
+        "description": "Bordures (dark)"
+      }
+    }
+  },
+  "typography": {
+    "fontFamilies": {
+      "sans": {
+        "value": "Geist, Geist Fallback, system-ui, sans-serif",
+        "type": "fontFamily"
+      },
+      "mono": {
+        "value": "Geist Mono, Geist Mono Fallback, monospace",
+        "type": "fontFamily"
+      }
+    },
+    "fontSizes": {
+      "xs": {
+        "value": "12px",
+        "type": "dimension"
+      },
+      "sm": {
+        "value": "14px",
+        "type": "dimension"
+      },
+      "base": {
+        "value": "16px",
+        "type": "dimension"
+      },
+      "lg": {
+        "value": "18px",
+        "type": "dimension"
+      },
+      "xl": {
+        "value": "20px",
+        "type": "dimension"
+      },
+      "2xl": {
+        "value": "24px",
+        "type": "dimension"
+      },
+      "3xl": {
+        "value": "30px",
+        "type": "dimension"
+      },
+      "4xl": {
+        "value": "36px",
+        "type": "dimension"
+      },
+      "5xl": {
+        "value": "48px",
+        "type": "dimension"
+      },
+      "6xl": {
+        "value": "60px",
+        "type": "dimension"
+      },
+      "7xl": {
+        "value": "72px",
+        "type": "dimension"
+      },
+      "8xl": {
+        "value": "96px",
+        "type": "dimension"
+      }
+    },
+    "fontWeights": {
+      "regular": {
+        "value": "400",
+        "type": "number"
+      },
+      "medium": {
+        "value": "500",
+        "type": "number"
+      },
+      "semibold": {
+        "value": "600",
+        "type": "number"
+      },
+      "bold": {
+        "value": "700",
+        "type": "number"
+      }
+    },
+    "lineHeights": {
+      "none": {
+        "value": "1",
+        "type": "number"
+      },
+      "tight": {
+        "value": "1.25",
+        "type": "number"
+      },
+      "normal": {
+        "value": "1.5",
+        "type": "number"
+      },
+      "relaxed": {
+        "value": "1.6",
+        "type": "number"
+      }
+    },
+    "textStyles": {
+      "h1": {
+        "fontSize": "48px",
+        "fontWeight": "700",
+        "lineHeight": "1.2",
+        "fontFamily": "sans"
+      },
+      "h2": {
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "lineHeight": "1.3",
+        "fontFamily": "sans"
+      },
+      "h3": {
+        "fontSize": "30px",
+        "fontWeight": "600",
+        "lineHeight": "1.4",
+        "fontFamily": "sans"
+      },
+      "h4": {
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "lineHeight": "1.5",
+        "fontFamily": "sans"
+      },
+      "body": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "1.5",
+        "fontFamily": "sans"
+      },
+      "bodyLarge": {
+        "fontSize": "18px",
+        "fontWeight": "400",
+        "lineHeight": "1.6",
+        "fontFamily": "sans"
+      },
+      "bodySmall": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "1.5",
+        "fontFamily": "sans"
+      },
+      "caption": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "1.4",
+        "fontFamily": "sans"
+      }
+    }
+  },
+  "spacing": {
+    "xs": {
+      "value": "4px",
+      "type": "dimension"
+    },
+    "sm": {
+      "value": "8px",
+      "type": "dimension"
+    },
+    "md": {
+      "value": "16px",
+      "type": "dimension"
+    },
+    "lg": {
+      "value": "24px",
+      "type": "dimension"
+    },
+    "xl": {
+      "value": "32px",
+      "type": "dimension"
+    },
+    "2xl": {
+      "value": "48px",
+      "type": "dimension"
+    },
+    "3xl": {
+      "value": "64px",
+      "type": "dimension"
+    }
+  },
+  "borderRadius": {
+    "none": {
+      "value": "0px",
+      "type": "dimension"
+    },
+    "sm": {
+      "value": "4px",
+      "type": "dimension"
+    },
+    "md": {
+      "value": "6px",
+      "type": "dimension"
+    },
+    "lg": {
+      "value": "8px",
+      "type": "dimension"
+    },
+    "xl": {
+      "value": "12px",
+      "type": "dimension"
+    },
+    "full": {
+      "value": "9999px",
+      "type": "dimension"
+    }
+  },
+  "shadows": {
+    "xs": {
+      "value": "0 1px 2px rgba(0, 0, 0, 0.05)",
+      "type": "shadow"
+    },
+    "sm": {
+      "value": "0 1px 3px rgba(0, 0, 0, 0.1)",
+      "type": "shadow"
+    },
+    "md": {
+      "value": "0 4px 6px rgba(0, 0, 0, 0.1)",
+      "type": "shadow"
+    },
+    "lg": {
+      "value": "0 10px 15px rgba(0, 0, 0, 0.1)",
+      "type": "shadow"
+    },
+    "xl": {
+      "value": "0 20px 25px rgba(0, 0, 0, 0.1)",
+      "type": "shadow"
+    }
+  },
+  "components": {
+    "button": {
+      "heights": {
+        "sm": "32px",
+        "default": "36px",
+        "lg": "40px"
+      },
+      "padding": {
+        "sm": "12px",
+        "default": "16px",
+        "lg": "24px"
+      },
+      "borderRadius": "8px"
+    },
+    "input": {
+      "height": "36px",
+      "padding": "12px",
+      "borderRadius": "8px",
+      "borderWidth": "1px"
+    },
+    "card": {
+      "padding": "24px",
+      "borderRadius": "12px",
+      "borderWidth": "1px",
+      "shadow": "xs"
+    }
+  }
+}
+
